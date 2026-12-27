@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "compass-cooldown",
+  "version": "1.0.0",
+  "name": "Compass Cooldown",
+  "description": "Created by @foreversol0 - создаю моды на заказ\nDisplays cooldown timer for special compasses",
+  "authors": ["@foreversol0"],
+  "contact": { "homepage": "https://t.me/gryadkamorkovki" },
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.compasscd.CompassCooldownMod"] },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "fabric-api": "*",
+    "minecraft": "~1.21.11",
+    "java": ">=21"
+  }
+}
